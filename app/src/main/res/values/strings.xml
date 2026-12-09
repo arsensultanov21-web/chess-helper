@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Шахматный подсказчик</string>
+    <string name="subtitle">Видит доску на экране и показывает стрелкой лучший ход</string>
+
+    <string name="warn_title">Важно: Fair Play</string>
+    <string name="warn_body">Использование подсказок в живых партиях против людей на chess.com и lichess нарушает правила Fair Play и может привести к блокировке аккаунта. Используй помощник для тренировки, анализа и партий с ботом.</string>
+
+    <string name="steps_title">Как пользоваться</string>
+    <string name="steps_body">1. Нажми «Запустить помощник» и разреши показ поверх окон и запись экрана.\n2. Открой приложение с шахматами, нажми «Калибровка доски» и обведи доску рамкой — зелёная сетка должна совпасть с клетками доски.\n3. В начале партии нажми «Новая партия» на плавающей панели.\n4. После каждого хода (своего и соперника) жми «Ход сделан» — поверх доски появится стрелка лучшего хода.</string>
+
+    <string name="btn_start">Запустить помощник</string>
+    <string name="btn_calibrate">Калибровка доски</string>
+    <string name="btn_new_game">Новая партия</string>
+    <string name="btn_fen">Ввести позицию вручную (FEN)</string>
+
+    <string name="settings_title">Настройки</string>
+    <string name="engine_label">Движок</string>
+    <string name="engine_local">Встроенный (работает сразу, ~1800 ELO)</string>
+    <string name="engine_stockfish">Stockfish (если добавлен в проект)</string>
+    <string name="strength_label">Сила расчёта</string>
+    <string name="strength_fast">Быстро (около 1 секунды)</string>
+    <string name="strength_normal">Средне (около 2 секунд)</string>
+    <string name="strength_strong">Сильно (около 5 секунд)</string>
+    <string name="auto_label">Следить за доской автоматически</string>
+
+    <string name="status_ready">Готов к запуску</string>
+    <string name="status_running">Помощник работает — смотри плавающую кнопку на экране</string>
+    <string name="status_no_projection">Запись экрана не разрешена</string>
+
+    <string name="tips_title">Подсказки</string>
+    <string name="tips_body">Отодвинь плавающую кнопку от доски, чтобы она не попадала в кадр. После поворота экрана калибровку нужно сделать заново. Если подсказка рассинхронизировалась — нажми «Новая партия» или введи FEN текущей позиции. Превращение пешки всегда считается в ферзя: при другом превращении введи FEN вручную.</string>
+
+    <string name="fen_dialog_title">Позиция (FEN)</string>
+    <string name="apply">Применить</string>
+    <string name="cancel">Отмена</string>
+    <string name="toast_overlay_needed">Разреши показ поверх других окон — это нужно для стрелки подсказки</string>
+    <string name="toast_start_first">Сначала запусти помощник</string>
+</resources>
