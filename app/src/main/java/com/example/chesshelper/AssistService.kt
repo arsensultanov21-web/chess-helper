@@ -11,9 +11,10 @@ import android.content.SharedPreferences
 import android.content.pm.ServiceInfo
 import android.content.res.Configuration
 import android.graphics.Bitmap
-import android.graphics.GradientDrawable
 import android.graphics.PixelFormat
+import android.graphics.drawable.GradientDrawable
 import android.hardware.display.DisplayManager
+import android.hardware.display.VirtualDisplay
 import android.media.Image
 import android.media.ImageReader
 import android.media.projection.MediaProjection
@@ -35,7 +36,7 @@ import android.widget.LinearLayout
 import android.widget.TextView
 import android.widget.Toast
 import androidx.core.app.NotificationCompat
-import androidx.core.content.ServiceCompat
+import androidx.core.app.ServiceCompat
 import com.example.chesshelper.engine.Chess
 import com.example.chesshelper.engine.Position
 import com.example.chesshelper.engine.SearchEngine
@@ -92,7 +93,7 @@ class AssistService : Service() {
 
     private var wm: WindowManager? = null
     private var projection: MediaProjection? = null
-    private var vdisplay: DisplayManager.VirtualDisplay? = null
+    private var vdisplay: VirtualDisplay? = null
     private var reader: ImageReader? = null
 
     private var screenW = 0
